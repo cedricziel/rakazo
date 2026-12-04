@@ -658,6 +658,10 @@ function LayoutContent() {
                         options={glassHeaderOptions(t`Run history`)}
                       />
                       <Stack.Screen name="board" options={glassHeaderOptions(t`Board`)} />
+                      <Stack.Screen
+                        name="ticket-fields"
+                        options={glassHeaderOptions(t`Edit fields`)}
+                      />
                       <Stack.Screen name="computer" options={{ title: t`Computer` }} />
                       <Stack.Screen
                         name="image"
